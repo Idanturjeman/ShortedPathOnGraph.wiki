@@ -1,4 +1,4 @@
-Welcome to the ShortedPathOnGraph wiki!
+## Welcome to the ShortedPathOnGraph wiki!
 
 This is my first project in object oriented with a github.
  it's been a part of the course on java from my university. 
