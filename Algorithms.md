@@ -1,4 +1,4 @@
-The algorithms calculate the [Directed Weighted Graph](https://github.com/Idanturjeman/PokemonGame/wiki/Directed-Weighted-Graph), and we can used it for our finding shorted path.
+The algorithms calculate the [Weighted Graph](https://github.com/Idanturjeman/ShortedPathOnGraph/wiki/Weighted-Graph), and we can used it for our finding shorted path.
 
 ## The function methods
 
