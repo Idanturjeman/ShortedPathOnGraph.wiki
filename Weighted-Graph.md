@@ -1,4 +1,4 @@
-This graph is a weighted and he contain a map of [Nodes](https://github.com/Idanturjeman/PokemonGame/wiki/Node).
+This graph is a weighted and he contain a map of [Nodes](https://github.com/Idanturjeman/ShortedPathOnGraph/wiki/Node-Info).
 
 ## The functions methods
 
