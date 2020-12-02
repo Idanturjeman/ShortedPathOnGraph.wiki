@@ -9,3 +9,5 @@ This is my first project in object oriented with a github.
   so follow me :) . 
 
 ![alt text](https://blog.coursera.org/wp-content/uploads/2019/03/blog-ASU-image-1.png)
+
+**For more information go to [Algorithms](https://github.com/Idanturjeman/PokemonGame/wiki/Algorithms) to figure how things are working**.
